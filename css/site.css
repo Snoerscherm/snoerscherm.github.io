@@ -1076,8 +1076,8 @@ p {
   background: var(--wit);
 }
 
-/* Twee kolommen: links computers met daaronder onderhoud, rechts reparatie over de hele hoogte */
-@media (min-width: 56rem) {
+/* Tablet: twee kolommen, links computers met daaronder onderhoud. Breder: één kolom per groep. */
+@media (min-width: 56rem) and (max-width: 63.99rem) {
   .bord {
     grid-template-rows: auto 1fr;
   }
@@ -1087,38 +1087,27 @@ p {
   }
 }
 
+@media (min-width: 64rem) {
+  .bord {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3rem;
+  }
+  .bord .rij__naam {
+    font-size: 1.5rem;
+  }
+  .bord .rij--spoed .rij__naam::after {
+    display: block;
+    width: fit-content;
+    margin: 0.35rem 0 0;
+  }
+}
+
 /* ---------- Voorbeeld uit de praktijk ---------- */
 
 .voorbeeld {
   display: grid;
-  gap: 2rem;
-  align-items: center;
-}
-
-@media (min-width: 52rem) {
-  .voorbeeld {
-    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-    gap: clamp(3rem, 6vw, 5.5rem);
-  }
-}
-
-.voorbeeld__beeld {
-  display: grid;
-  place-items: center;
-  padding: clamp(1.5rem, 1rem + 2vw, 2.75rem);
-  border-radius: var(--r-l);
-  background: var(--papier);
-}
-
-.tekening {
-  width: min(100%, 17rem);
-  height: auto;
-}
-
-.voorbeeld__tekst {
-  display: grid;
   gap: 1.1rem;
-  max-width: 38rem;
+  max-width: 40rem;
 }
 
 .voorbeeld__label {
