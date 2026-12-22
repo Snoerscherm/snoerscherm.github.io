@@ -1,12 +1,12 @@
 {% extends "basis.html" %}
-{% set h1 = "Apparaat stuk?" %}
+{% set h1 = "Werkt iets niet?" %}
 {% block inhoud %}
 <section class="hero" aria-labelledby="hero-kop">
   <div class="wrap">
   <div class="hero__grid">
     <div>
-      <h1 id="hero-kop">Apparaat stuk? <span class="hero__ondertitel">Computerhulp en reparatie aan huis in Delft en omstreken</span></h1>
-      <p class="hero__tekst">Ik ben Maurits van Snoer &amp; Scherm. Ik help met computers en laptops, en ik repareer koffiemachines, stofzuigers, audio en ander elektrisch apparaat. Bij u thuis in {{ site.plaatsen_tekst }}, of u geeft uw apparaat af op een plek die u uitkomt.</p>
+      <h1 id="hero-kop">Werkt iets niet? <span class="hero__ondertitel">Computerhulp en reparatie aan huis in Delft en omstreken</span></h1>
+      <p class="hero__tekst">Ik ben Maurits. Ik help met computers, met instellingen en met kapotte apparaten. Dat gaat van een rookmachine repareren tot een slimme deurbel installeren, met de app erbij.</p>
       <div class="knoppen">
         {{ o.knop_app("App mij") }}
         {{ o.knop_bel() }}
@@ -28,7 +28,7 @@
   <div class="wrap">
     <div class="sectie__kop">
       <h2 id="diensten-kop">Waar kan ik mee helpen?</h2>
-      <p>Kies uw apparaat. Op elke pagina staan de klachten die ik het vaakst tegenkom, met wat er meestal achter zit.</p>
+      <p>Kies wat bij uw vraag past.</p>
     </div>
     <div class="bord">
       {% for groep in ["computers", "apparaten"] %}
@@ -43,37 +43,52 @@
       {% endfor %}
     </div>
     <div class="bord__voet">
-      <p>Staat uw apparaat er niet bij? Stuur een foto via WhatsApp, dan hoort u of ik het kan maken. Telefoons, magnetrons en soldeerwerk doe ik niet.</p>
-      <a class="tekstlink" href="{{ wa('Hallo Maurits, ik stuur een foto van mijn apparaat. Kunt u dit repareren?') }}" rel="noopener">App een foto {{ o.icoon("pijl") }}</a>
+      <p>Staat het er niet bij? Bel gerust of stuur een foto, dan hoort u of ik kan helpen. Telefoons, magnetrons en soldeerwerk repareer ik niet.</p>
+      <a class="tekstlink" href="{{ wa('Hallo Maurits, ik stuur een foto van mijn apparaat. Kunt u hiermee helpen?') }}" rel="noopener">App een foto {{ o.icoon("pijl") }}</a>
     </div>
   </div>
 </section>
 
-<section class="sectie" id="werkwijze" aria-labelledby="werkwijze-kop">
+<section class="sectie" id="voorbeeld" aria-labelledby="voorbeeld-kop">
+  <div class="wrap voorbeeld">
+    <div class="voorbeeld__beeld">
+      {{ o.tekening_deurbel() }}
+    </div>
+    <div class="voorbeeld__tekst">
+      <p class="voorbeeld__label">Een voorbeeld</p>
+      <h2 id="voorbeeld-kop">Een slimme deurbel die niet goed werkte</h2>
+      <p>Een klant had een deurbel met camera laten ophangen. De bel werkte niet goed, en de app was lastig te begrijpen.</p>
+      <p>Ik heb de deurbel nagekeken en de app ingesteld. Nu is op de telefoon en op de iPad te zien wie er voor de deur staat.</p>
+      <p><a class="tekstlink" href="apparaten-instellen-delft.html">Hulp bij het instellen van apparaten {{ o.icoon("pijl") }}</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sectie sectie--papier" id="werkwijze" aria-labelledby="werkwijze-kop">
   <div class="wrap">
     <div class="sectie__kop">
-      <h2 id="werkwijze-kop">Zo gaat het in zijn werk</h2>
-      <p>U weet wat een reparatie kost voordat ik eraan begin.</p>
+      <h2 id="werkwijze-kop">Zo werkt het</h2>
+      <p>U weet wat het kost voordat ik begin.</p>
     </div>
     <ol class="stappen">
       <li class="stap">
         <h3>U appt of belt</h3>
-        <p>Vertel kort wat er mis is. Een foto van het apparaat of van de foutmelding scheelt vaak een hoop vragen.</p>
+        <p>Vertel kort wat er niet werkt. Een foto helpt, maar hoeft niet.</p>
       </li>
       <li class="stap">
-        <h3>Ik zoek uit wat er kapot is</h3>
-        <p>Bij u thuis of nadat u het hebt ingeleverd. Dat onderzoek is gratis. Daarna noem ik een vaste prijs en beslist u of ik het repareer.</p>
+        <h3>Ik zoek uit wat er mis is</h3>
+        <p>Dat onderzoek is gratis. Daarna noem ik een vaste prijs, en u beslist of ik verderga.</p>
       </li>
       <li class="stap">
-        <h3>Reparatie, betalen, garantie</h3>
-        <p>Na uw akkoord repareer ik het apparaat. U betaalt achteraf met een betaalverzoek, per overboeking of contant. Op mijn werk zit 3 maanden garantie.</p>
+        <h3>Ik los het op</h3>
+        <p>U betaalt achteraf: met een betaalverzoek, per overboeking of contant. Op mijn werk zit 3 maanden garantie.</p>
       </li>
     </ol>
     <p class="meer"><a class="tekstlink" href="werkwijze-en-kosten.html">Alles over werkwijze en kosten {{ o.icoon("pijl") }}</a></p>
   </div>
 </section>
 
-<section class="sectie sectie--papier" aria-labelledby="manieren-kop">
+<section class="sectie" aria-labelledby="manieren-kop">
   <div class="wrap">
     <div class="sectie__kop">
       <h2 id="manieren-kop">Bij u thuis of op een afgesproken plek</h2>
@@ -87,25 +102,18 @@
         <div class="manier__inhoud">
           <span class="badge">{{ o.icoon("pin") }}{{ site.plaatsen_tekst }}</span>
           <h3>Hulp bij u thuis</h3>
-          <p>Handig voor computerhulp en voor apparaten die u liever niet versjouwt, zoals een afzuigkap of een volautomaat. De reparatie gebeurt aan uw eigen tafel, met uitleg in gewone woorden.</p>
+          <p>U hoeft niets te versjouwen. We gaan samen aan tafel zitten, en ik leg in gewone woorden uit wat ik doe.</p>
           <a class="tekstlink" href="computerhulp-aan-huis-delft.html">Computerhulp aan huis {{ o.icoon("pijl") }}</a>
         </div>
       </article>
       <article class="manier manier--zwart op-zwart">
+        <div class="manier__foto">
+          {{ o.foto("laptop-open", [560, 960], "Een laptop wordt opengeschroefd op de werkbank", "(min-width: 74rem) 35rem, (min-width: 56rem) 46vw, 92vw", 960, 710) }}
+        </div>
         <div class="manier__inhoud">
           <span class="badge">{{ o.icoon("klok") }}Op afspraak</span>
           <h3>Afgeven waar het u uitkomt</h3>
-          <p>Werkt of studeert u in Delft, of bent u overdag niet thuis? Dan spreken we een tijd en plek af waar u het apparaat afgeeft.</p>
-          <ol class="mini-stappen">
-            <li>U appt of belt voor een afspraak.</li>
-            <li>U geeft het apparaat af op de afgesproken tijd en plek.</li>
-            <li>U hoort wat er kapot is en wat het kost, voordat ik begin.</li>
-          </ol>
-          <address class="manier__adres">
-            <span class="manier__adres-label">Bijvoorbeeld bij</span>
-            <strong>{{ site.inleverpunt.naam }}</strong>
-            <span>{{ site.inleverpunt.straat }}, naast station Delft</span>
-          </address>
+          <p>Bent u overdag niet thuis? Dan spreken we een tijd en plek af, bijvoorbeeld bij {{ site.inleverpunt.naam }} naast station Delft.</p>
           <a class="tekstlink" href="inleveren-op-afspraak-delft.html">Zo werkt inleveren op afspraak {{ o.icoon("pijl") }}</a>
         </div>
       </article>
@@ -113,40 +121,37 @@
   </div>
 </section>
 
-<section class="sectie" aria-labelledby="over-kop">
+<section class="sectie sectie--papier" aria-labelledby="over-kop">
   <div class="wrap over">
     <div class="over__foto">
       {{ o.foto("maurits-portret", [400, 720], "Portret van Maurits Oldenburg", "17rem", 720, 720) }}
     </div>
     <div class="over__tekst">
       <h2 id="over-kop">Ik ben Maurits</h2>
-      <p class="lead">Ik help mensen in Delft en omstreken met hun computer, en met elektrische apparaten die het niet meer doen.</p>
-      <p>Ik leg uit wat er kapot is zonder vaktaal, en ik zeg het eerlijk als repareren niet meer loont. Een apparaat dat weer werkt, scheelt u een nieuwe aankoop en hoeft niet bij het afval.</p>
+      <p class="lead">Ik help mensen in Delft en omstreken met apparaten die niet doen wat ze moeten doen.</p>
+      <p>Ik leg uit wat er aan de hand is, zonder vaktaal. U mag alles vragen, ook twee keer. En loont repareren niet meer, dan zeg ik dat eerlijk.</p>
       <p><a class="tekstlink" href="over-mij.html">Meer over mij {{ o.icoon("pijl") }}</a></p>
     </div>
   </div>
 </section>
 
-<section class="sectie sectie--papier" aria-labelledby="vragen-kop">
+<section class="sectie" aria-labelledby="vragen-kop">
   <div class="wrap wrap--smal">
     <div class="sectie__kop">
       <h2 id="vragen-kop">Veelgestelde vragen</h2>
     </div>
     <div class="vragen">
-      {% call o.vraag("Wat kost een reparatie?") %}
-      <p>Dat hangt af van het apparaat en van wat er kapot is. Na het gratis onderzoek noem ik een vaste prijs, en pas als u daarmee akkoord gaat, begin ik.</p>
+      {% call o.vraag("Wat kost het?") %}
+      <p>Dat hangt af van wat er moet gebeuren. U hoort eerst een vaste prijs. Pas als u akkoord gaat, begin ik.</p>
       {% endcall %}
       {% call o.vraag("Wat als mijn apparaat niet te repareren is?") %}
-      <p>Dan betaalt u niets voor het onderzoek. U weet wel wat er mis is, en ik zeg eerlijk of een nieuw apparaat verstandiger is.</p>
+      <p>Dan betaalt u niets voor het onderzoek, en weet u wel wat er mis is.</p>
       {% endcall %}
-      {% call o.vraag("Welke reparaties doet u niet?") %}
-      <p>Telefoons, magnetrons en reparaties waarbij gesoldeerd moet worden, zoals een kapotte laadpoort of de joystick van een PlayStation- of Xbox-controller. Bij twijfel kunt u een foto sturen via WhatsApp.</p>
+      {% call o.vraag("Helpt u ook met instellingen en apps?") %}
+      <p>Ja. Bijvoorbeeld met een slimme deurbel, een printer, een tv of een app op uw telefoon of tablet. Lees meer over <a href="apparaten-instellen-delft.html">apparaten instellen</a>.</p>
       {% endcall %}
       {% call o.vraag("Hoe snel kunt u helpen?") %}
-      <p>Dat hangt af van mijn agenda en het apparaat. Bij een gehackt account probeer ik binnen 24 uur te reageren, en water over een laptop gaat altijd voor. Ik ben bereikbaar van {{ site.uren }}.</p>
-      {% endcall %}
-      {% call o.vraag("Krijg ik garantie?") %}
-      <p>Ja. Op mijn werk zit 3 maanden garantie, gerekend vanaf de dag van de reparatie. Voor onderdelen die ik plaats, geldt de garantie van de leverancier.</p>
+      <p>Dat hangt af van mijn agenda. Water over een laptop gaat altijd voor, en bij een gehackt account probeer ik binnen 24 uur te reageren.</p>
       {% endcall %}
     </div>
     <p class="meer"><a class="tekstlink" href="veelgestelde-vragen.html">Alle vragen en antwoorden {{ o.icoon("pijl") }}</a></p>

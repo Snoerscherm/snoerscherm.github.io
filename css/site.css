@@ -71,8 +71,8 @@ body {
   background: var(--wit);
   color: var(--zwart);
   font-family: var(--tekst);
-  font-size: 1.0625rem;
-  line-height: 1.6;
+  font-size: 1.125rem;
+  line-height: 1.65;
   font-feature-settings: "cv11", "ss01";
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -80,7 +80,7 @@ body {
 
 @media (min-width: 48rem) {
   body {
-    font-size: 1.125rem;
+    font-size: 1.1875rem;
   }
 }
 
@@ -440,6 +440,26 @@ p {
   }
 }
 
+/* Net te smal voor de hele knop: dan alleen het telefoonicoon */
+@media (min-width: 62rem) and (max-width: 66.99rem) {
+  .kop-app {
+    display: none !important;
+  }
+  .kop-bel-mobiel {
+    display: inline-grid;
+  }
+}
+
+/* Kleine telefoons: logo krimpt mee, zodat de menuknop in beeld blijft */
+@media (max-width: 25.99rem) {
+  .site-kop__binnen {
+    gap: 0.75rem;
+  }
+  .logo img {
+    height: min(2.25rem, (100vw - 9rem) * 0.145);
+  }
+}
+
 /* Uitklapmenu Diensten */
 
 .heeft-menu {
@@ -636,12 +656,12 @@ p {
 .sectie__kop p {
   margin-top: 1rem;
   color: var(--tekst-2);
-  font-size: 1.125rem;
+  font-size: 1.1875rem;
 }
 
 @media (min-width: 48rem) {
   .sectie__kop p {
-    font-size: 1.1875rem;
+    font-size: 1.25rem;
   }
 }
 
@@ -686,12 +706,12 @@ p {
 .hero__tekst {
   max-width: 34rem;
   margin-top: 1.5rem;
-  font-size: 1.125rem;
+  font-size: 1.1875rem;
 }
 
 @media (min-width: 48rem) {
   .hero__tekst {
-    font-size: 1.1875rem;
+    font-size: 1.3125rem;
   }
 }
 
@@ -735,7 +755,7 @@ p {
   align-items: center;
   gap: 0.6rem;
   margin-top: 1.25rem;
-  font-size: 0.9375rem;
+  font-size: 1.0625rem;
   font-weight: 500;
 }
 
@@ -829,7 +849,7 @@ p {
 
 .afspraak__tekst span {
   color: var(--tekst-2);
-  font-size: 0.9375rem;
+  font-size: 1.0625rem;
 }
 
 .afspraken--balk {
@@ -996,7 +1016,7 @@ p {
 .rij__info {
   grid-column: 1;
   color: var(--tekst-2);
-  font-size: 1rem;
+  font-size: 1.0625rem;
   line-height: 1.4;
 }
 
@@ -1049,6 +1069,45 @@ p {
 
 .sectie--papier .bord__voet {
   background: var(--wit);
+}
+
+/* ---------- Voorbeeld uit de praktijk ---------- */
+
+.voorbeeld {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+@media (min-width: 52rem) {
+  .voorbeeld {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: clamp(3rem, 6vw, 5.5rem);
+  }
+}
+
+.voorbeeld__beeld {
+  display: grid;
+  place-items: center;
+  padding: clamp(1.5rem, 1rem + 2vw, 2.75rem);
+  border-radius: var(--r-l);
+  background: var(--papier);
+}
+
+.tekening {
+  width: min(100%, 17rem);
+  height: auto;
+}
+
+.voorbeeld__tekst {
+  display: grid;
+  gap: 1.1rem;
+  max-width: 38rem;
+}
+
+.voorbeeld__label {
+  font-weight: 600;
+  color: var(--tekst-2);
 }
 
 /* ---------- Stappen ---------- */
@@ -1244,38 +1303,6 @@ p {
   padding-top: 0.5rem;
 }
 
-.mini-stappen {
-  display: grid;
-  gap: 0.6rem;
-  margin: 0.25rem 0 0.5rem;
-  padding: 0;
-  list-style: none;
-  counter-reset: mini;
-}
-
-.mini-stappen li {
-  display: grid;
-  grid-template-columns: 1.75rem 1fr;
-  gap: 0.75rem;
-  align-items: start;
-  counter-increment: mini;
-}
-
-.mini-stappen li::before {
-  content: counter(mini);
-  display: grid;
-  place-items: center;
-  width: 1.75rem;
-  height: 1.75rem;
-  border-radius: 50%;
-  background: var(--geel);
-  color: var(--zwart);
-  font-family: var(--kop);
-  font-weight: 700;
-  font-size: 0.95rem;
-  padding-top: 0.12em;
-}
-
 .manier--zwart {
   background: var(--zwart);
   color: var(--wit);
@@ -1316,7 +1343,7 @@ p {
   border-radius: 8px;
   background: var(--geel);
   color: var(--zwart);
-  font-size: 0.875rem;
+  font-size: 1rem;
   font-weight: 600;
 }
 
@@ -1700,7 +1727,7 @@ p {
 
 .kruimels {
   margin-bottom: clamp(1.5rem, 1rem + 2vw, 2.5rem);
-  font-size: 0.9375rem;
+  font-size: 1rem;
 }
 
 .kruimels ol {
@@ -1747,12 +1774,12 @@ p {
 .paginakop__intro {
   max-width: 40rem;
   margin-top: 1.25rem;
-  font-size: 1.125rem;
+  font-size: 1.1875rem;
 }
 
 @media (min-width: 48rem) {
   .paginakop__intro {
-    font-size: 1.1875rem;
+    font-size: 1.3125rem;
   }
 }
 
@@ -1807,9 +1834,9 @@ p {
 }
 
 .tekst h2 {
-  margin-top: 2.75rem;
-  font-size: clamp(1.55rem, 1.3rem + 1vw, 2.1rem);
-  line-height: 1.05;
+  margin-top: 3.5rem;
+  font-size: clamp(1.7rem, 1.4rem + 1.1vw, 2.25rem);
+  line-height: 1.1;
 }
 
 .tekst h2:first-child {
@@ -1883,6 +1910,10 @@ p {
 
 .tekst .kader {
   margin-block: 1.75rem;
+}
+
+.tekst > .kader:first-child {
+  margin-top: 0;
 }
 
 .zijkolom {

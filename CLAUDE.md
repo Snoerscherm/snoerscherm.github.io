@@ -29,7 +29,10 @@ Een nieuwe pagina: maak `_bron/paginas/<naam>.html` (kopieer een bestaande diens
 - Beloof niet meer dan klopt: het onderzoek is gratis en kost niets als repareren niet lukt; de reparatie zelf wordt betaald na akkoord op een vaste prijs. 3 maanden garantie op arbeid, onderdelen volgen de garantie van de leverancier.
 - Noem de btw of de kleineondernemersregeling niet op de site.
 - Presenteer Snoer & Scherm niet als eenmanszaak: geen "mijn eigen bedrijf", "één persoon" of "ik kom zelf langs". Schrijf "hulp bij u thuis" of "de reparatie kan bij u thuis".
-- Niet in het aanbod: telefoons, magnetrons, soldeerwerk (laadpoorten, sticks van PlayStation- en Xbox-controllers).
+- Het aanbod is breed en dat mag te zien zijn: van een rookmachine repareren tot een slimme videodeurbel installeren, met de app erbij. Hulp bij instellingen en apps hoort er dus bij, ook op een telefoon of tablet.
+- Houd het rustig voor oudere bezoekers: grote koppen, hooguit twee of drie zinnen per blok, geen vaktaal (geen "SSD", "tweestapsverificatie" of "pop-up"). Schrijf niet in de tekst dat iets speciaal voor ouderen is, behalve op de pagina voor senioren.
+- Voorbeelden uit de praktijk zijn anoniem: geen namen, plaats, datum of bedrag.
+- Niet in het aanbod: reparatie van telefoons, magnetrons, soldeerwerk (laadpoorten, sticks van PlayStation- en Xbox-controllers).
 - Geen woon- of werkadres van Maurits op de site. Inleveren gebeurt op afspraak op een plek die de klant uitkomt; The Social Hub naast station Delft staat er alleen als voorbeeld. Geen "balie", "inloop" of andere negatieve afbakening.
 
 ## Beweging

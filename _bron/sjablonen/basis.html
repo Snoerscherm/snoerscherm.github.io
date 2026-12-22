@@ -126,8 +126,8 @@
 <section class="oproep op-zwart" aria-labelledby="oproep-kop">
   <div class="wrap oproep__grid">
     <div>
-      <h2 id="oproep-kop">{% block oproep_kop %}Vertel me wat er kapot is{% endblock %}</h2>
-      <p>{% block oproep_tekst %}Een kort appje met een foto is genoeg om te beginnen. Ik reageer van {{ site.uren }}, ook in het weekend.{% endblock %}</p>
+      <h2 id="oproep-kop">{% block oproep_kop %}Vertel me wat er niet werkt{% endblock %}</h2>
+      <p>{% block oproep_tekst %}Bel gerust, of stuur een appje met een foto. Ik ben bereikbaar van {{ site.uren }}, ook in het weekend.{% endblock %}</p>
     </div>
     <div class="oproep__acties">
       {{ o.knop_app("App " ~ site.tel, wa_tekst|default("Hallo Maurits, ik heb een vraag."), "knop knop--geel") }}
@@ -143,7 +143,7 @@
     <div class="site-voet__grid">
       <div class="site-voet__merk">
         <img src="{{ p }}img/logo-snoer-en-scherm-licht.png" width="661" height="96" alt="Snoer &amp; Scherm" loading="lazy">
-        <p>Computerhulp en reparatie aan huis in Delft en omstreken.</p>
+        <p>Computerhulp, apparaten instellen en reparatie, aan huis in Delft en omstreken.</p>
         <a class="site-voet__google" href="{{ site.google }}" rel="noopener">{{ o.icoon("ster") }}Bekijk mijn Google-profiel</a>
       </div>
       {% for groep in ["computers", "apparaten"] %}

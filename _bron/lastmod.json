@@ -1,62 +1,66 @@
 {
  "404.html": {
-  "datum": "2026-10-30",
-  "hash": "3b7736e3034540dc"
+  "datum": "2026-12-22",
+  "hash": "9d876ac01a368324"
+ },
+ "apparaten-instellen-delft.html": {
+  "datum": "2026-12-22",
+  "hash": "aa5ec95978846e0b"
  },
  "computerhulp-aan-huis-delft.html": {
-  "datum": "2026-10-30",
-  "hash": "8857be63c5ff4e31"
+  "datum": "2026-12-22",
+  "hash": "79cd50334f96ed28"
  },
  "computerhulp-senioren-delft.html": {
-  "datum": "2026-10-30",
-  "hash": "d8798ede2b020345"
+  "datum": "2026-12-22",
+  "hash": "664d81cdc251ae58"
  },
  "feest-av-apparatuur-reparatie-delft.html": {
-  "datum": "2026-10-30",
-  "hash": "964fd603a934e63f"
+  "datum": "2026-12-22",
+  "hash": "d1752b0a402fb744"
  },
  "huishoudelijke-apparaten-reparatie-delft.html": {
-  "datum": "2026-10-30",
-  "hash": "eda039e5edd59b96"
+  "datum": "2026-12-22",
+  "hash": "04165411ec5501c8"
  },
  "index.html": {
-  "datum": "2026-10-30",
-  "hash": "8bedaebd2eacb095"
+  "datum": "2026-12-22",
+  "hash": "55379bfcbd2814ae"
  },
  "inleveren-op-afspraak-delft.html": {
-  "datum": "2026-10-30",
-  "hash": "1b49bf73046e508b"
+  "datum": "2026-12-22",
+  "hash": "562167a7a5ba61cd"
  },
  "kleine-elektronica-reparatie-delft.html": {
-  "datum": "2026-10-30",
-  "hash": "cb1fc1f82a5ad8a6"
+  "datum": "2026-12-22",
+  "hash": "bc1dcf73d85f1b9e"
  },
  "koffiemachine-reparatie-delft.html": {
-  "datum": "2026-10-30",
-  "hash": "2fda63329d409e32"
+  "datum": "2026-12-22",
+  "hash": "1cda630cf0da4153"
  },
  "over-mij.html": {
-  "datum": "2026-10-30",
-  "hash": "0deda575100dc447"
+  "datum": "2026-12-22",
+  "hash": "10164c5905e0cba9"
  },
  "platenspeler-audio-reparatie-delft.html": {
-  "datum": "2026-10-30",
-  "hash": "80373889551b65d8"
+  "datum": "2026-12-22",
+  "hash": "488ba9d3bc6e6ce6"
  },
  "stofzuiger-reparatie-delft.html": {
-  "datum": "2026-10-30",
-  "hash": "0819406c5f17fdb2"
+  "datum": "2026-12-22",
+  "hash": "37329c057533560a"
  },
  "veelgestelde-vragen.html": {
-  "datum": "2026-10-30",
-  "hash": "64bb52a21440fb20"
+  "datum": "2026-12-22",
+  "hash": "4a11160452889ec8"
  },
  "water-over-laptop-delft.html": {
-  "datum": "2026-10-30",
-  "hash": "df41100742c72cf5"
+  "datum": "2026-12-22",
+  "hash": "d1086cb5801faf4d"
  },
  "werkwijze-en-kosten.html": {
-  "datum": "2026-10-30",
-  "hash": "084307dde3e43718"
+  "datum": "2026-12-22",
+  "hash": "1cc5618f3d39e086"
  }
 }

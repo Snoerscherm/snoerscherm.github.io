@@ -49,21 +49,23 @@ SITE = {
 # Volgorde = volgorde op het dienstenbord, in het menu en in de footer.
 DIENSTEN = [
     {"groep": "computers", "url": "computerhulp-aan-huis-delft.html", "naam": "Computerhulp aan huis",
-     "info": "Trage laptop, virus, gehackt e-mailadres of een nieuwe computer instellen"},
+     "info": "Trage laptop, virus, gehackte e-mail of een nieuwe computer"},
+    {"groep": "computers", "url": "apparaten-instellen-delft.html", "naam": "Apparaten instellen",
+     "info": "Slimme deurbel, tv, printer of een app op uw telefoon"},
     {"groep": "computers", "url": "water-over-laptop-delft.html", "naam": "Water over uw laptop",
-     "info": "Wat u nu meteen moet doen, en waarom haast helpt", "spoed": True},
+     "info": "Wat u nu meteen moet doen", "spoed": True},
     {"groep": "computers", "url": "computerhulp-senioren-delft.html", "naam": "Computerhulp voor senioren",
-     "info": "Uitleg in gewone woorden, bij u aan tafel en in uw tempo"},
+     "info": "Rustige uitleg, bij u aan tafel"},
     {"groep": "apparaten", "url": "koffiemachine-reparatie-delft.html", "naam": "Koffiemachines",
-     "info": "Senseo, Nespresso en volautomaten van De'Longhi, Philips en Jura"},
+     "info": "Senseo, Nespresso en volautomaten"},
     {"groep": "apparaten", "url": "stofzuiger-reparatie-delft.html", "naam": "Stofzuigers",
-     "info": "Steelstofzuigers en robots zoals Roomba en Roborock"},
+     "info": "Steelstofzuigers en robotstofzuigers"},
     {"groep": "apparaten", "url": "huishoudelijke-apparaten-reparatie-delft.html", "naam": "Huishouden en gereedschap",
      "info": "Afzuigkap, strijkijzer, waterkoker, mixer of boormachine"},
     {"groep": "apparaten", "url": "platenspeler-audio-reparatie-delft.html", "naam": "Platenspeler en audio",
      "info": "Platenspelers, versterkers en luidsprekers"},
     {"groep": "apparaten", "url": "feest-av-apparatuur-reparatie-delft.html", "naam": "Feest- en AV-apparatuur",
-     "info": "Rookmachines, licht, actieve speakers en mengpanelen"},
+     "info": "Rookmachines, licht, speakers en mengpanelen"},
     {"groep": "apparaten", "url": "kleine-elektronica-reparatie-delft.html", "naam": "Kleine elektronica",
      "info": "Joy-Con drift, e-readers, koptelefoons en printers"},
 ]
@@ -82,17 +84,20 @@ INFO = [
 for _i in INFO:
     DIENST[_i["url"]] = {**_i, "naam": _i["lang"]}
 
-GROEP_NAAM = {"computers": "Computers en laptops", "apparaten": "Elektrische apparaten"}
+GROEP_NAAM = {"computers": "Computers en instellingen", "apparaten": "Elektrische apparaten"}
 
 # Elke pagina: bestand, sjabloon, titel, beschrijving en waar hij in de kruimels hangt.
 PAGINAS = [
     {"bestand": "index.html", "titel": "Computerhulp en reparatie aan huis in Delft | Snoer & Scherm",
-     "beschrijving": "Computerhulp en reparatie van koffiemachines, stofzuigers en audio, aan huis in Delft, Delfgauw, Pijnacker, Nootdorp en Rijswijk. Onderzoek gratis, prijs vooraf.",
+     "beschrijving": "Computerhulp, apparaten instellen en reparatie, van rookmachine tot slimme deurbel. Aan huis in Delft, Delfgauw, Pijnacker, Nootdorp en Rijswijk. Prijs vooraf.",
      "prio": "1.0", "soort": "home"},
 
     {"bestand": "computerhulp-aan-huis-delft.html", "dienst": "Computerhulp en laptopreparatie",
      "titel": "Computerhulp en laptopreparatie in Delft | Snoer & Scherm",
      "beschrijving": "Trage laptop, virus, gehackt e-mailadres of een nieuwe computer instellen? Maurits helpt aan huis in Delft en omstreken. Gratis onderzoek, vaste prijs vooraf."},
+    {"bestand": "apparaten-instellen-delft.html", "dienst": "Hulp bij het instellen van apparaten",
+     "titel": "Deurbel of ander apparaat instellen, Delft | Snoer & Scherm",
+     "beschrijving": "Werkt uw slimme deurbel, tv, printer of app niet zoals u wilt? Ik installeer het en stel het in, bij u thuis in Delft en omstreken. U hoort de prijs vooraf."},
     {"bestand": "water-over-laptop-delft.html", "dienst": "Waterschade aan laptops verhelpen",
      "titel": "Water over uw laptop in Delft? Dit moet u nu doen | Snoer & Scherm",
      "beschrijving": "Water, koffie of een ander vocht over uw laptop gemorst in Delft? Lees wat u nu direct moet doen en waarom snelheid bepaalt of uw laptop het overleeft."},
@@ -123,7 +128,7 @@ PAGINAS = [
     {"bestand": "inleveren-op-afspraak-delft.html", "titel": "Apparaat inleveren op afspraak in Delft | Snoer & Scherm",
      "beschrijving": "Laptop of apparaat kapot en liever niet thuis wachten? Geef het op afspraak af op een plek die u uitkomt in Delft, bijvoorbeeld naast station Delft."},
     {"bestand": "over-mij.html", "titel": "Over Maurits Oldenburg | Snoer & Scherm in Delft",
-     "beschrijving": "Maak kennis met Maurits Oldenburg van Snoer & Scherm: computerhulp en reparatie van elektrische apparaten, aan huis in Delft en omstreken.",
+     "beschrijving": "Maak kennis met Maurits Oldenburg van Snoer & Scherm: computerhulp, apparaten instellen en reparatie, aan huis in Delft en omstreken.",
      "soort": "over"},
     {"bestand": "veelgestelde-vragen.html", "titel": "Veelgestelde vragen | Snoer & Scherm, computerhulp Delft",
      "beschrijving": "Wat kost een reparatie, hoe snel kunt u komen, wat repareer ik niet en hoe zit het met garantie? Antwoorden op de vragen die ik het vaakst krijg.",
@@ -153,7 +158,7 @@ def bedrijf_schema():
         "email": SITE["email"],
         "image": SITE["url"] + SITE["deelbeeld"],
         "logo": SITE["url"] + "img/icoon-192.png",
-        "description": "Computerhulp en reparatie van elektrische apparaten, aan huis in Delft en omstreken.",
+        "description": "Computerhulp, apparaten instellen en reparatie van elektrische apparaten, aan huis in Delft en omstreken.",
         "founder": {"@type": "Person", "@id": SITE["url"] + "over-mij.html#maurits", "name": SITE["eigenaar"]},
         "areaServed": [{"@type": "City", "name": p} for p in SITE["plaatsen"]],
         "sameAs": [SITE["google"]],
