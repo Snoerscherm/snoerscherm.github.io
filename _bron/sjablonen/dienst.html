@@ -5,6 +5,7 @@
     kort      (optioneel) korte naam in de kruimels
     foto      (optioneel) dict met naam, breedtes, alt, br, ho voor de foto naast de kop
     verder    lijst met URL's van diensten onderaan bij "Ook handig"
+    toon_afspraken  (optioneel) false laat de afvinklijst in de zijkolom weg
     wa_tekst  het WhatsApp-bericht dat al klaarstaat
   en vult de blokken intro en tekst (en eventueel zijkolom).
 #}
@@ -50,7 +51,9 @@
       </article>
       <aside class="zijkolom" aria-label="Afspraken en contact">
         {% block zijkolom %}
+        {% if toon_afspraken|default(true) %}
         {{ o.afspraken("kaart") }}
+        {% endif %}
         <div class="zijkolom__contact op-zwart">
           <p><strong>Vraag het Maurits</strong>App een foto van het apparaat of bel, dan hoort u snel of ik kan helpen.</p>
           {{ o.knop_app("App mij", wa_tekst|default("Hallo Maurits, ik heb een vraag."), "knop knop--geel") }}

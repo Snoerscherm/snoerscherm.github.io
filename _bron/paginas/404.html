@@ -14,8 +14,8 @@
 <div class="sectie">
   <div class="wrap">
     <div class="bord">
-      {% for groep in ["computers", "apparaten"] %}
-      <div class="bord__groep">
+      {% for groep in groep_naam %}
+      <div class="bord__groep groep--{{ groep }}">
         <h2>{{ groep_naam[groep] }}</h2>
         <ul class="rijen" role="list">
           {% for d in diensten if d.groep == groep %}

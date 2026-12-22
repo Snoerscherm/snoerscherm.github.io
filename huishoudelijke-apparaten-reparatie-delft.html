@@ -39,7 +39,7 @@
    "email": "maurits@snoerscherm.nl",
    "image": "https://snoerscherm.nl/img/snoer-en-scherm-delen.jpg",
    "logo": "https://snoerscherm.nl/img/icoon-192.png",
-   "description": "Computerhulp en reparatie van elektrische apparaten, aan huis in Delft en omstreken.",
+   "description": "Technische hulp aan huis in Delft en omstreken, bij alles met een stekker of knop. Van onderhoud tot aankoopadvies en reparatie.",
    "founder": {
     "@type": "Person",
     "@id": "https://snoerscherm.nl/over-mij.html#maurits",
@@ -149,7 +149,7 @@
     {
      "@type": "ListItem",
      "position": 2,
-     "name": "Elektrische apparaten",
+     "name": "Reparatie van apparaten",
      "item": "https://snoerscherm.nl/"
     },
     {
@@ -192,16 +192,24 @@
           <button class="hoofdnav__link" type="button" aria-expanded="false" aria-controls="dienstenmenu">Diensten <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-omlaag"></use></svg></button>
           <div class="menu" id="dienstenmenu">
             <div class="menu__paneel">
-              <div class="menu__groep">
-                <h2>Computers en laptops</h2>
+              <div class="menu__groep groep--computers">
+                <h2>Computers en instellingen</h2>
                 <ul>
                   <li><a href="computerhulp-aan-huis-delft.html">Computerhulp aan huis</a></li>
+                  <li><a href="apparaten-instellen-delft.html">Apparaten instellen</a></li>
                   <li><a href="water-over-laptop-delft.html">Water over uw laptop</a></li>
                   <li><a href="computerhulp-senioren-delft.html">Computerhulp voor senioren</a></li>
                 </ul>
               </div>
-              <div class="menu__groep">
-                <h2>Elektrische apparaten</h2>
+              <div class="menu__groep groep--onderhoud">
+                <h2>Onderhoud en advies</h2>
+                <ul>
+                  <li><a href="radiatoren-ontluchten-cv-bijvullen-delft.html">Radiatoren en cv bijvullen</a></li>
+                  <li><a href="aankoopadvies-delft.html">Aankoopadvies</a></li>
+                </ul>
+              </div>
+              <div class="menu__groep groep--apparaten">
+                <h2>Reparatie van apparaten</h2>
                 <ul>
                   <li><a href="koffiemachine-reparatie-delft.html">Koffiemachines</a></li>
                   <li><a href="stofzuiger-reparatie-delft.html">Stofzuigers</a></li>
@@ -232,13 +240,19 @@
 </header>
 
 <div class="mobielmenu" id="mobielmenu">
-  <h2>Computers en laptops</h2>
+  <h2>Computers en instellingen</h2>
   <ul>
     <li><a href="computerhulp-aan-huis-delft.html">Computerhulp aan huis</a></li>
+    <li><a href="apparaten-instellen-delft.html">Apparaten instellen</a></li>
     <li><a href="water-over-laptop-delft.html">Water over uw laptop</a></li>
     <li><a href="computerhulp-senioren-delft.html">Computerhulp voor senioren</a></li>
   </ul>
-  <h2>Elektrische apparaten</h2>
+  <h2>Onderhoud en advies</h2>
+  <ul>
+    <li><a href="radiatoren-ontluchten-cv-bijvullen-delft.html">Radiatoren en cv bijvullen</a></li>
+    <li><a href="aankoopadvies-delft.html">Aankoopadvies</a></li>
+  </ul>
+  <h2>Reparatie van apparaten</h2>
   <ul>
     <li><a href="koffiemachine-reparatie-delft.html">Koffiemachines</a></li>
     <li><a href="stofzuiger-reparatie-delft.html">Stofzuigers</a></li>
@@ -267,7 +281,7 @@
     <nav class="kruimels" aria-label="Kruimelpad">
       <ol>
         <li><a href="./">Home</a></li>
-        <li><a href="./#diensten">Elektrische apparaten</a></li>
+        <li><a href="./#diensten">Reparatie van apparaten</a></li>
         <li><span aria-current="page">Huishouden en gereedschap</span></li>
       </ol>
     </nav>
@@ -342,12 +356,12 @@
       <ul class="rijen" role="list">
   <li><a class="rij" href="koffiemachine-reparatie-delft.html">
   <span class="rij__naam">Koffiemachines</span>
-  <span class="rij__info">Senseo, Nespresso en volautomaten van De&#39;Longhi, Philips en Jura</span>
+  <span class="rij__info">Senseo, Nespresso en volautomaten</span>
   <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-pijl"></use></svg>
 </a></li>
   <li><a class="rij" href="stofzuiger-reparatie-delft.html">
   <span class="rij__naam">Stofzuigers</span>
-  <span class="rij__info">Steelstofzuigers en robots zoals Roomba en Roborock</span>
+  <span class="rij__info">Steelstofzuigers en robotstofzuigers</span>
   <svg class="ico" aria-hidden="true" focusable="false"><use href="#i-pijl"></use></svg>
 </a></li>
   <li><a class="rij" href="kleine-elektronica-reparatie-delft.html">
@@ -364,8 +378,8 @@
 <section class="oproep op-zwart" aria-labelledby="oproep-kop">
   <div class="wrap oproep__grid">
     <div>
-      <h2 id="oproep-kop">Vertel me wat er kapot is</h2>
-      <p>Een kort appje met een foto is genoeg om te beginnen. Ik reageer van 10.00 tot 22.00 uur, ook in het weekend.</p>
+      <h2 id="oproep-kop">Vertel me wat er niet werkt</h2>
+      <p>Bel gerust, of stuur een appje met een foto. Ik ben bereikbaar van 10.00 tot 22.00 uur, ook in het weekend.</p>
     </div>
     <div class="oproep__acties">
       <a class="knop knop--geel" href="https://wa.me/31152001202?text=Hallo%20Maurits%2C%20ik%20heb%20een%20vraag%20over%20een%20huishoudelijk%20apparaat." rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg><span>App 015-2001202</span></a>
@@ -380,19 +394,27 @@
     <div class="site-voet__grid">
       <div class="site-voet__merk">
         <img src="img/logo-snoer-en-scherm-licht.png" width="661" height="96" alt="Snoer &amp; Scherm" loading="lazy">
-        <p>Computerhulp en reparatie aan huis in Delft en omstreken.</p>
+        <p>Technische hulp aan huis in Delft en omstreken, bij alles met een stekker of knop.</p>
         <a class="site-voet__google" href="https://maps.app.goo.gl/x6gsZct3UxF71vwT9?g_st=ac" rel="noopener"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-ster"></use></svg>Bekijk mijn Google-profiel</a>
       </div>
-      <nav aria-label="Computers en laptops">
-        <h2>Computers en laptops</h2>
+      <nav class="groep--computers" aria-label="Computers en instellingen">
+        <h2>Computers en instellingen</h2>
         <ul>
           <li><a href="computerhulp-aan-huis-delft.html">Computerhulp aan huis</a></li>
+          <li><a href="apparaten-instellen-delft.html">Apparaten instellen</a></li>
           <li><a href="water-over-laptop-delft.html">Water over uw laptop</a></li>
           <li><a href="computerhulp-senioren-delft.html">Computerhulp voor senioren</a></li>
         </ul>
       </nav>
-      <nav aria-label="Elektrische apparaten">
-        <h2>Elektrische apparaten</h2>
+      <nav class="groep--onderhoud" aria-label="Onderhoud en advies">
+        <h2>Onderhoud en advies</h2>
+        <ul>
+          <li><a href="radiatoren-ontluchten-cv-bijvullen-delft.html">Radiatoren en cv bijvullen</a></li>
+          <li><a href="aankoopadvies-delft.html">Aankoopadvies</a></li>
+        </ul>
+      </nav>
+      <nav class="groep--apparaten" aria-label="Reparatie van apparaten">
+        <h2>Reparatie van apparaten</h2>
         <ul>
           <li><a href="koffiemachine-reparatie-delft.html">Koffiemachines</a></li>
           <li><a href="stofzuiger-reparatie-delft.html">Stofzuigers</a></li>
