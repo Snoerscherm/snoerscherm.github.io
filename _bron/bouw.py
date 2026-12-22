@@ -51,11 +51,15 @@ DIENSTEN = [
     {"groep": "computers", "url": "computerhulp-aan-huis-delft.html", "naam": "Computerhulp aan huis",
      "info": "Trage laptop, virus, gehackte e-mail of een nieuwe computer"},
     {"groep": "computers", "url": "apparaten-instellen-delft.html", "naam": "Apparaten instellen",
-     "info": "Slimme deurbel, tv, printer of een app op uw telefoon"},
+     "info": "Tv, wifi, printer, tablet of slimme deurbel"},
     {"groep": "computers", "url": "water-over-laptop-delft.html", "naam": "Water over uw laptop",
      "info": "Wat u nu meteen moet doen", "spoed": True},
     {"groep": "computers", "url": "computerhulp-senioren-delft.html", "naam": "Computerhulp voor senioren",
      "info": "Rustige uitleg, bij u aan tafel"},
+    {"groep": "onderhoud", "url": "radiatoren-ontluchten-cv-bijvullen-delft.html", "naam": "Radiatoren en cv bijvullen",
+     "info": "Als een radiator koud blijft of borrelt"},
+    {"groep": "onderhoud", "url": "aankoopadvies-delft.html", "naam": "Aankoopadvies",
+     "info": "Welke laptop, tv of printer past bij u?"},
     {"groep": "apparaten", "url": "koffiemachine-reparatie-delft.html", "naam": "Koffiemachines",
      "info": "Senseo, Nespresso en volautomaten"},
     {"groep": "apparaten", "url": "stofzuiger-reparatie-delft.html", "naam": "Stofzuigers",
@@ -84,26 +88,34 @@ INFO = [
 for _i in INFO:
     DIENST[_i["url"]] = {**_i, "naam": _i["lang"]}
 
-GROEP_NAAM = {"computers": "Computers en instellingen", "apparaten": "Elektrische apparaten"}
+# Volgorde van de groepen in het menu, op het dienstenbord en in de footer.
+GROEP_NAAM = {"computers": "Computers en instellingen", "onderhoud": "Onderhoud en advies",
+              "apparaten": "Reparatie van apparaten"}
 
 # Elke pagina: bestand, sjabloon, titel, beschrijving en waar hij in de kruimels hangt.
 PAGINAS = [
-    {"bestand": "index.html", "titel": "Computerhulp en reparatie aan huis in Delft | Snoer & Scherm",
-     "beschrijving": "Computerhulp, apparaten instellen en reparatie, van rookmachine tot slimme deurbel. Aan huis in Delft, Delfgauw, Pijnacker, Nootdorp en Rijswijk. Prijs vooraf.",
+    {"bestand": "index.html", "titel": "Technische hulp aan huis in Delft | Snoer & Scherm",
+     "beschrijving": "Hulp bij alles met een stekker of knop: onderhoud, aankoopadvies, computerhulp en reparatie. Aan huis in Delft, Delfgauw, Pijnacker, Nootdorp en Rijswijk.",
      "prio": "1.0", "soort": "home"},
 
     {"bestand": "computerhulp-aan-huis-delft.html", "dienst": "Computerhulp en laptopreparatie",
      "titel": "Computerhulp en laptopreparatie in Delft | Snoer & Scherm",
      "beschrijving": "Trage laptop, virus, gehackt e-mailadres of een nieuwe computer instellen? Maurits helpt aan huis in Delft en omstreken. Gratis onderzoek, vaste prijs vooraf."},
     {"bestand": "apparaten-instellen-delft.html", "dienst": "Hulp bij het instellen van apparaten",
-     "titel": "Deurbel of ander apparaat instellen, Delft | Snoer & Scherm",
-     "beschrijving": "Werkt uw slimme deurbel, tv, printer of app niet zoals u wilt? Ik installeer het en stel het in, bij u thuis in Delft en omstreken. U hoort de prijs vooraf."},
+     "titel": "Tv, wifi, printer of deurbel instellen, Delft | Snoer & Scherm",
+     "beschrijving": "Hulp met uw tv, wifi, printer, tablet, slimme deurbel of een nieuw apparaat? Ik stel het voor u in, bij u thuis in Delft en omstreken. U hoort de prijs vooraf."},
     {"bestand": "water-over-laptop-delft.html", "dienst": "Waterschade aan laptops verhelpen",
      "titel": "Water over uw laptop in Delft? Dit moet u nu doen | Snoer & Scherm",
      "beschrijving": "Water, koffie of een ander vocht over uw laptop gemorst in Delft? Lees wat u nu direct moet doen en waarom snelheid bepaalt of uw laptop het overleeft."},
     {"bestand": "computerhulp-senioren-delft.html", "dienst": "Computerhulp voor senioren",
      "titel": "Computerhulp voor senioren in Delft | Snoer & Scherm",
      "beschrijving": "Hulp met uw computer, e-mail, foto's of printer, bij u thuis in Delft en omstreken. Uitleg zonder vaktaal en hulp bij verdachte berichten. Onderzoek gratis."},
+    {"bestand": "radiatoren-ontluchten-cv-bijvullen-delft.html", "dienst": "Radiatoren ontluchten en cv bijvullen",
+     "titel": "Radiatoren ontluchten en cv bijvullen Delft | Snoer & Scherm",
+     "beschrijving": "Blijft een radiator koud, borrelt hij of is de waterdruk te laag? Ik ontlucht uw radiatoren en vul de cv bij, bij u thuis in Delft en omstreken."},
+    {"bestand": "aankoopadvies-delft.html", "dienst": "Aankoopadvies voor apparaten",
+     "titel": "Aankoopadvies laptop, tv of printer in Delft | Snoer & Scherm",
+     "beschrijving": "Een nieuwe laptop, tv of printer kopen? Ik kijk met u mee wat u nodig heeft en of het past bij wat u al heeft. Bij u thuis in Delft en omstreken."},
     {"bestand": "koffiemachine-reparatie-delft.html", "dienst": "Koffiemachine reparatie",
      "titel": "Koffiemachine reparatie in Delft | Snoer & Scherm",
      "beschrijving": "Uw Senseo, Nespresso of volautomaat van De'Longhi, Philips of Jura kapot? Ik repareer koffiemachines aan huis in Delft en omstreken."},
@@ -128,9 +140,9 @@ PAGINAS = [
     {"bestand": "inleveren-op-afspraak-delft.html", "titel": "Apparaat inleveren op afspraak in Delft | Snoer & Scherm",
      "beschrijving": "Laptop of apparaat kapot en liever niet thuis wachten? Geef het op afspraak af op een plek die u uitkomt in Delft, bijvoorbeeld naast station Delft."},
     {"bestand": "over-mij.html", "titel": "Over Maurits Oldenburg | Snoer & Scherm in Delft",
-     "beschrijving": "Maak kennis met Maurits Oldenburg van Snoer & Scherm: computerhulp, apparaten instellen en reparatie, aan huis in Delft en omstreken.",
+     "beschrijving": "Maak kennis met Maurits Oldenburg van Snoer & Scherm: technische hulp aan huis in Delft en omstreken, van onderhoud tot aankoopadvies en reparatie.",
      "soort": "over"},
-    {"bestand": "veelgestelde-vragen.html", "titel": "Veelgestelde vragen | Snoer & Scherm, computerhulp Delft",
+    {"bestand": "veelgestelde-vragen.html", "titel": "Veelgestelde vragen | Snoer & Scherm, technische hulp Delft",
      "beschrijving": "Wat kost een reparatie, hoe snel kunt u komen, wat repareer ik niet en hoe zit het met garantie? Antwoorden op de vragen die ik het vaakst krijg.",
      "soort": "faq"},
 
@@ -158,7 +170,7 @@ def bedrijf_schema():
         "email": SITE["email"],
         "image": SITE["url"] + SITE["deelbeeld"],
         "logo": SITE["url"] + "img/icoon-192.png",
-        "description": "Computerhulp, apparaten instellen en reparatie van elektrische apparaten, aan huis in Delft en omstreken.",
+        "description": "Technische hulp aan huis in Delft en omstreken, bij alles met een stekker of knop. Van onderhoud tot aankoopadvies en reparatie.",
         "founder": {"@type": "Person", "@id": SITE["url"] + "over-mij.html#maurits", "name": SITE["eigenaar"]},
         "areaServed": [{"@type": "City", "name": p} for p in SITE["plaatsen"]],
         "sameAs": [SITE["google"]],

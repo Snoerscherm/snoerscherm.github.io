@@ -492,6 +492,11 @@ p {
   box-shadow: 0 24px 40px -24px rgba(0, 0, 0, 0.45);
 }
 
+.menu__paneel .groep--apparaten {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
 .menu__groep h2 {
   margin: 0 0 0.4rem 0.6rem;
   font-family: var(--tekst);
@@ -687,7 +692,7 @@ p {
 }
 
 .hero h1 {
-  font-size: clamp(3.4rem, 1.8rem + 7vw, 6.75rem);
+  font-size: clamp(3rem, 1.9rem + 4.6vw, 5.6rem);
   line-height: 0.92;
   letter-spacing: -0.03em;
 }
@@ -1069,6 +1074,17 @@ p {
 
 .sectie--papier .bord__voet {
   background: var(--wit);
+}
+
+/* Twee kolommen: links computers met daaronder onderhoud, rechts reparatie over de hele hoogte */
+@media (min-width: 56rem) {
+  .bord {
+    grid-template-rows: auto 1fr;
+  }
+  .bord .groep--apparaten {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
 }
 
 /* ---------- Voorbeeld uit de praktijk ---------- */
@@ -1597,6 +1613,16 @@ p {
   .site-voet__grid {
     grid-template-columns: 1.3fr 1fr 1.05fr 0.95fr 1.2fr;
   }
+  .site-voet__grid > * {
+    grid-row: 1 / span 2;
+  }
+  .site-voet__grid > .groep--computers {
+    grid-row: 1;
+  }
+  .site-voet__grid > .groep--onderhoud {
+    grid-column: 2;
+    grid-row: 2;
+  }
   .site-voet__merk {
     grid-column: auto;
   }
@@ -1902,6 +1928,15 @@ p {
 .kader ol,
 .kader ul {
   margin: 0;
+}
+
+.kader p + ul,
+.kader ul + p {
+  margin-top: 0.75rem;
+}
+
+.tekst .kader--geel ul li::marker {
+  color: var(--zwart);
 }
 
 .kader p + p {

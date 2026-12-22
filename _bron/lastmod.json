@@ -1,66 +1,74 @@
 {
  "404.html": {
   "datum": "2026-12-22",
-  "hash": "9d876ac01a368324"
+  "hash": "96bbc299d35b6533"
+ },
+ "aankoopadvies-delft.html": {
+  "datum": "2026-12-22",
+  "hash": "f559c17374dd7037"
  },
  "apparaten-instellen-delft.html": {
   "datum": "2026-12-22",
-  "hash": "aa5ec95978846e0b"
+  "hash": "2a28beca86aced5b"
  },
  "computerhulp-aan-huis-delft.html": {
   "datum": "2026-12-22",
-  "hash": "79cd50334f96ed28"
+  "hash": "0dbcc6a8773cf1be"
  },
  "computerhulp-senioren-delft.html": {
   "datum": "2026-12-22",
-  "hash": "664d81cdc251ae58"
+  "hash": "bb17d7f648aac1d4"
  },
  "feest-av-apparatuur-reparatie-delft.html": {
   "datum": "2026-12-22",
-  "hash": "d1752b0a402fb744"
+  "hash": "e3ebcbefdf7e73e3"
  },
  "huishoudelijke-apparaten-reparatie-delft.html": {
   "datum": "2026-12-22",
-  "hash": "04165411ec5501c8"
+  "hash": "e2b8ff8b9bba74a4"
  },
  "index.html": {
   "datum": "2026-12-22",
-  "hash": "55379bfcbd2814ae"
+  "hash": "a2b4b81fcd3c931d"
  },
  "inleveren-op-afspraak-delft.html": {
   "datum": "2026-12-22",
-  "hash": "562167a7a5ba61cd"
+  "hash": "1099c4133c6f24ba"
  },
  "kleine-elektronica-reparatie-delft.html": {
   "datum": "2026-12-22",
-  "hash": "bc1dcf73d85f1b9e"
+  "hash": "8542b62393d1e97b"
  },
  "koffiemachine-reparatie-delft.html": {
   "datum": "2026-12-22",
-  "hash": "1cda630cf0da4153"
+  "hash": "b1a8fc05209a202a"
  },
  "over-mij.html": {
   "datum": "2026-12-22",
-  "hash": "10164c5905e0cba9"
+  "hash": "32332995c85bf579"
  },
  "platenspeler-audio-reparatie-delft.html": {
   "datum": "2026-12-22",
-  "hash": "488ba9d3bc6e6ce6"
+  "hash": "44310cad7a02c5d9"
+ },
+ "radiatoren-ontluchten-cv-bijvullen-delft.html": {
+  "datum": "2026-12-22",
+  "hash": "50f765ca66d4ac01"
  },
  "stofzuiger-reparatie-delft.html": {
   "datum": "2026-12-22",
-  "hash": "37329c057533560a"
+  "hash": "eeb13433d4ddec9e"
  },
  "veelgestelde-vragen.html": {
   "datum": "2026-12-22",
-  "hash": "4a11160452889ec8"
+  "hash": "1592ce0cadf5c1ec"
  },
  "water-over-laptop-delft.html": {
   "datum": "2026-12-22",
-  "hash": "d1086cb5801faf4d"
+  "hash": "4b0d1122a54784ee"
  },
  "werkwijze-en-kosten.html": {
   "datum": "2026-12-22",
-  "hash": "1cc5618f3d39e086"
+  "hash": "ce0eb2af78987548"
  }
 }

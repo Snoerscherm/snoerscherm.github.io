@@ -1,12 +1,12 @@
 {% extends "basis.html" %}
-{% set h1 = "Werkt iets niet?" %}
+{% set h1 = "Technische hulp aan huis" %}
 {% block inhoud %}
 <section class="hero" aria-labelledby="hero-kop">
   <div class="wrap">
   <div class="hero__grid">
     <div>
-      <h1 id="hero-kop">Werkt iets niet? <span class="hero__ondertitel">Computerhulp en reparatie aan huis in Delft en omstreken</span></h1>
-      <p class="hero__tekst">Ik ben Maurits. Ik help met computers, met instellingen en met kapotte apparaten. Dat gaat van een rookmachine repareren tot een slimme deurbel installeren, met de app erbij.</p>
+      <h1 id="hero-kop">Technische hulp aan huis <span class="hero__ondertitel">Voor alles met een stekker of knop, in Delft en omstreken</span></h1>
+      <p class="hero__tekst">Ik ben Maurits. Ik help u met onderhoud, aankoopadvies en reparatie. Een trage laptop, een slimme deurbel met een app, een koude radiator of een kapotte rookmachine: vraag het gerust.</p>
       <div class="knoppen">
         {{ o.knop_app("App mij") }}
         {{ o.knop_bel() }}
@@ -31,8 +31,8 @@
       <p>Kies wat bij uw vraag past.</p>
     </div>
     <div class="bord">
-      {% for groep in ["computers", "apparaten"] %}
-      <div class="bord__groep">
+      {% for groep in groep_naam %}
+      <div class="bord__groep groep--{{ groep }}">
         <h3>{{ groep_naam[groep] }}</h3>
         <ul class="rijen" role="list">
           {% for d in diensten if d.groep == groep %}
@@ -148,7 +148,7 @@
       <p>Dan betaalt u niets voor het onderzoek, en weet u wel wat er mis is.</p>
       {% endcall %}
       {% call o.vraag("Helpt u ook met instellingen en apps?") %}
-      <p>Ja. Bijvoorbeeld met een slimme deurbel, een printer, een tv of een app op uw telefoon of tablet. Lees meer over <a href="apparaten-instellen-delft.html">apparaten instellen</a>.</p>
+      <p>Ja. Bijvoorbeeld met uw wifi, tv, printer, tablet of een nieuw apparaat. Lees meer over <a href="apparaten-instellen-delft.html">apparaten instellen</a>.</p>
       {% endcall %}
       {% call o.vraag("Hoe snel kunt u helpen?") %}
       <p>Dat hangt af van mijn agenda. Water over een laptop gaat altijd voor, en bij een gehackt account probeer ik binnen 24 uur te reageren.</p>

@@ -1,0 +1,30 @@
+{% extends "dienst.html" %}
+{% set h1 = "Aankoopadvies bij u thuis in Delft" %}
+{% set kort = "Aankoopadvies" %}
+{% set wa_tekst = "Hallo Maurits, ik wil iets nieuws kopen en zou graag advies willen." %}
+{% set verder = ["apparaten-instellen-delft.html", "computerhulp-aan-huis-delft.html", "werkwijze-en-kosten.html"] %}
+
+{# "Gratis onderzoek" hoort bij reparaties en zou hier lijken alsof advies gratis is. #}
+{% set toon_afspraken = false %}
+
+{% block oproep_kop %}Vertel me wat u zoekt{% endblock %}
+{% block oproep_tekst %}Bel gerust, of stuur een appje. Ik ben bereikbaar van {{ site.uren }}, ook in het weekend.{% endblock %}
+
+{% block intro %}Een nieuwe laptop, tv of printer kiezen valt niet mee, want er is zoveel te koop. Ik kijk met u mee wat u nodig heeft, en wat niet.{% endblock %}
+
+{% block tekst %}
+<h2>Welke laptop moet ik kopen?</h2>
+<p>Dat hangt af van wat u ermee doet. Voor e-mail, foto's en internet is een eenvoudige laptop vaak genoeg. We lopen samen na wat u nu gebruikt en wat u mist.</p>
+
+<h2>Kan ik het oude apparaat beter laten repareren?</h2>
+<p>Soms wel. Ik kijk eerst naar wat u al heeft, en zeg eerlijk of een reparatie nog loont.</p>
+
+<h2>Past het bij wat ik al in huis heb?</h2>
+<p>Een printer moet werken met uw computer, en een tv moet passen bij uw aansluiting en uw kastje. Dat zoek ik uit voordat u iets koopt.</p>
+
+<h2>Wie zet het daarna klaar?</h2>
+<p>Dat kan ik ook voor u doen. Lees meer over <a href="apparaten-instellen-delft.html">apparaten instellen</a>.</p>
+
+<h2>Wat kost het?</h2>
+<p>U hoort de prijs voordat ik begin.</p>
+{% endblock %}

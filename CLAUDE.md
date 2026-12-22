@@ -29,6 +29,8 @@ Een nieuwe pagina: maak `_bron/paginas/<naam>.html` (kopieer een bestaande diens
 - Beloof niet meer dan klopt: het onderzoek is gratis en kost niets als repareren niet lukt; de reparatie zelf wordt betaald na akkoord op een vaste prijs. 3 maanden garantie op arbeid, onderdelen volgen de garantie van de leverancier.
 - Noem de btw of de kleineondernemersregeling niet op de site.
 - Presenteer Snoer & Scherm niet als eenmanszaak: geen "mijn eigen bedrijf", "één persoon" of "ik kom zelf langs". Schrijf "hulp bij u thuis" of "de reparatie kan bij u thuis".
+- De omschrijving is **Technische hulp aan huis**: hulp bij alles met een stekker of knop, van onderhoud tot aankoopadvies en reparatie. Gebruik die in titels, koppen en de footer.
+- Verwarming: alleen radiatoren ontluchten en de cv bijvullen. Zet er altijd bij dat lekkage, storing en onderhoud van de ketel voor een erkende installateur zijn (werk aan gastoestellen mag alleen met certificaat). Schrijf dus niet "cv-onderhoud".
 - Het aanbod is breed en dat mag te zien zijn: van een rookmachine repareren tot een slimme videodeurbel installeren, met de app erbij. Hulp bij instellingen en apps hoort er dus bij, ook op een telefoon of tablet.
 - Houd het rustig voor oudere bezoekers: grote koppen, hooguit twee of drie zinnen per blok, geen vaktaal (geen "SSD", "tweestapsverificatie" of "pop-up"). Schrijf niet in de tekst dat iets speciaal voor ouderen is, behalve op de pagina voor senioren.
 - Voorbeelden uit de praktijk zijn anoniem: geen namen, plaats, datum of bedrag.

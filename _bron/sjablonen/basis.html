@@ -67,8 +67,8 @@
           <button class="hoofdnav__link" type="button" aria-expanded="false" aria-controls="dienstenmenu">Diensten {{ o.icoon("omlaag") }}</button>
           <div class="menu" id="dienstenmenu">
             <div class="menu__paneel">
-              {% for groep in ["computers", "apparaten"] %}
-              <div class="menu__groep">
+              {% for groep in groep_naam %}
+              <div class="menu__groep groep--{{ groep }}">
                 <h2>{{ groep_naam[groep] }}</h2>
                 <ul>
                   {% for d in diensten if d.groep == groep %}
@@ -97,7 +97,7 @@
 </header>
 
 <div class="mobielmenu" id="mobielmenu">
-  {% for groep in ["computers", "apparaten"] %}
+  {% for groep in groep_naam %}
   <h2>{{ groep_naam[groep] }}</h2>
   <ul>
     {% for d in diensten if d.groep == groep %}
@@ -143,11 +143,11 @@
     <div class="site-voet__grid">
       <div class="site-voet__merk">
         <img src="{{ p }}img/logo-snoer-en-scherm-licht.png" width="661" height="96" alt="Snoer &amp; Scherm" loading="lazy">
-        <p>Computerhulp, apparaten instellen en reparatie, aan huis in Delft en omstreken.</p>
+        <p>Technische hulp aan huis in Delft en omstreken, bij alles met een stekker of knop.</p>
         <a class="site-voet__google" href="{{ site.google }}" rel="noopener">{{ o.icoon("ster") }}Bekijk mijn Google-profiel</a>
       </div>
-      {% for groep in ["computers", "apparaten"] %}
-      <nav aria-label="{{ groep_naam[groep] }}">
+      {% for groep in groep_naam %}
+      <nav class="groep--{{ groep }}" aria-label="{{ groep_naam[groep] }}">
         <h2>{{ groep_naam[groep] }}</h2>
         <ul>
           {% for d in diensten if d.groep == groep %}
